@@ -1,15 +1,3 @@
-> **ma•te•ri•al•ize**
->
-> verb | məˈtirēəˌlīz |
->
-> become actual fact; happen: the assumed savings may not materialize.
->- appear or be present: the train didn't materialize.
->
-> (of a ghost, spirit, or similar entity) appear in bodily form: he plays a teenager whose make-believe friend materializes.
->- [with object] cause to appear in bodily or physical form: a medium, she was reputed to materialize substances.
-
----
-
 > A phased read-manifest in, a real **isolated, audited environment** out — with a
 > fail-closed provenance record of exactly what's inside. Declarative coldness by
 > construction.
